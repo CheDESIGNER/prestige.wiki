@@ -23,7 +23,7 @@ width: 100px;
 /*end header*/
 ```
 
-### Убираем логотип Chedesiner из подвала
+### Убираем логотип CheDESIGNER из подвала
 Файл footer.rpl удаляем код
 ```html
 <div class="colum">
